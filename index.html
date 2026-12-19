@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <!-- Digital Motion demonstration website -->
+    <meta name="robots" content="noindex, nofollow" data-dm-demo>
+    <script src="dm/dm-config.js?v=e681c21d7a"></script>
+    <script src="dm/dm-demo.js?v=e681c21d7a"></script>
+    <link rel="icon" href="dm/favicon.ico" sizes="48x48" data-dm-demo>
+    <link rel="icon" href="dm/icon.png" sizes="192x192" type="image/png" data-dm-demo>
+    <link rel="apple-touch-icon" href="dm/apple-icon.png" sizes="180x180" data-dm-demo>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kinetik Club — démo réseau de salles de sport · Demo by Digital Motion</title>
+<meta name="claude:search" content="Demo fitness club chain website for a fictional Moroccan gym network called Kinetik Club. Bold hero with free trial form, club finder by city, membership plans, group classes, a weekly class schedule with day tabs and an app section, like a national gym chain site. Purple and lime colours, French copy, prices in dirhams.">
+<style>
+@font-face{font-family:"Archivo";src:url(fonts/archivo-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+</style>
+<style>
+:root{color-scheme:light;--p:#4c1d95;--p2:#2e1065;--a:#a3e635;--ink:#17131f;--mut:#625b6e;--line:#e7e3ee;--bg:#fff;--soft:#f5f3f8}
+*{box-sizing:border-box;min-width:0}
+:root[data-theme]{color-scheme:light}
+button{-webkit-appearance:none;appearance:none;color:inherit;background-color:transparent}
+input,select,textarea{color:inherit;-webkit-text-fill-color:currentColor}
+a:has(>div),a:has(>img),a:has(>h3){display:block}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;width:100%;height:100%;object-fit:cover}
+.w{max-width:1240px;margin:0 auto;padding:0 16px}
+h1,h2,h3{margin:0;line-height:1;font-weight:900}
+button,input,select{font:inherit;font-size:16px}
+.btn{background:var(--a);color:var(--p2);border:0;border-radius:6px;padding:13px 22px;font-weight:800;cursor:pointer;display:inline-block}
+.btn.v{background:var(--p);color:#fff}
+.dm{background:#111;color:#fff;font-size:13px;text-align:center;padding:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="dm">Site de démonstration · réseau fictif · réalisé par Digital Motion</div>
+
+<style>
+header{background:var(--p2);color:#fff;position:sticky;top:0;z-index:9}
+header .w{display:flex;align-items:center;gap:22px;padding-block:13px}
+.logo{font:900 26px Archivo;letter-spacing:-1px;margin-right:auto}.logo i{color:var(--a);font-style:normal}
+header nav{display:flex;gap:20px;font-weight:600}
+@media(max-width:820px){header nav{display:none}}
+.hero{background:var(--p);color:#fff;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:560px}
+.hero .t{padding:56px 40px 56px max(16px,calc((100vw - 1240px)/2 + 16px));display:flex;flex-direction:column;justify-content:center;gap:18px}
+.hero h1{font-size:clamp(44px,6.4vw,84px);text-transform:uppercase;letter-spacing:-2px}
+.hero h1 span{color:var(--a)}
+.hero p{font-size:18px;color:#ddd3f2;margin:0;max-width:520px}
+.trial{background:#fff;color:var(--ink);border-radius:10px;padding:16px;display:grid;grid-template-columns:1fr 1fr auto;gap:8px;max-width:620px}
+.trial input,.trial select{border:1px solid var(--line);border-radius:6px;padding:12px;min-height:46px}
+.trial .ok{grid-column:1/-1;color:var(--p);font-weight:700;display:none}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.hero .im{height:300px}.trial{grid-template-columns:1fr}}
+.kpi{display:flex;gap:30px;flex-wrap:wrap}.kpi b{display:block;font-size:34px;color:var(--a)}
+</style>
+<header><div class="w"><a class="logo" href="#">KINETIK<i>.</i></a><nav><a href="#clubs">Nos clubs</a><a href="#offres">Abonnements</a><a href="#cours">Cours</a><a href="#planning">Planning</a></nav><a class="btn" href="#">Espace membre</a></div></header>
+<section class="hero"><div class="t"><h1>Rejoins<br><span>le club</span></h1><p>28 clubs au Maroc, plus de 60 cours par semaine et des coachs diplômés. Viens tester gratuitement pendant 3 jours.</p>
+<form class="trial" id="tf"><input id="tn" placeholder="Prénom et nom" aria-label="Nom" required><select id="tc" aria-label="Club"></select><button class="btn">Essai gratuit</button><div class="ok" id="tok"></div></form>
+<div class="kpi"><span><b>28</b>clubs</span><span><b>95 000</b>membres</span><span><b>6 h – 23 h</b>7 jours sur 7</span></div><small style="color:#c9bde4">Chiffres d'exemple.</small></div><div class="im"><img src="img/gym1.jpg" alt="Salle de musculation avec haltères"></div></section>
+
+<style>
+.sec{padding-block:64px}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:22px;flex-wrap:wrap}
+.sh h2{font-size:clamp(32px,4.4vw,52px);text-transform:uppercase;letter-spacing:-1px}
+.cf{display:grid;grid-template-columns:260px minmax(0,1fr);gap:20px}
+.cities{display:grid;gap:6px;align-content:start;grid-auto-columns:max-content}
+.cities button{text-align:left;border:1px solid var(--line);background:#fff;border-radius:8px;padding:12px 14px;font-weight:700;cursor:pointer;display:flex;justify-content:space-between;gap:14px}
+.cities button.on{background:var(--p);color:#fff;border-color:var(--p)}
+.cl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.club{border:1px solid var(--line);border-radius:10px;padding:18px;display:grid;gap:6px}
+.club h3{font-size:20px;font-weight:800}
+.club span{color:var(--mut);font-size:14px}
+.club .tags{display:flex;gap:6px;flex-wrap:wrap}.club .tags i{font-style:normal;font-size:12px;background:var(--soft);padding:3px 8px;border-radius:4px;font-weight:600}
+@media(max-width:800px){.cf{grid-template-columns:1fr}.cities{grid-auto-flow:column;overflow-x:auto}.cities button{white-space:nowrap}.cl{grid-template-columns:1fr}}
+.offres{background:var(--soft)}
+.og{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.of{background:#fff;border-radius:12px;padding:28px;display:flex;flex-direction:column;gap:10px;border:2px solid transparent}
+.of.best{border-color:var(--p);position:relative}
+.of.best::before{content:"Le plus choisi";position:absolute;top:-13px;left:24px;background:var(--a);color:var(--p2);font-weight:800;font-size:13px;padding:3px 10px;border-radius:4px}
+.of h3{font-size:26px;font-weight:800}
+.of .pr{font-size:46px;font-weight:900;color:var(--p)}.of .pr small{font-size:16px;color:var(--mut);font-weight:600}
+.of ul{padding-left:18px;margin:0 0 10px;color:var(--mut)}
+.of .btn{margin-top:auto;text-align:center}
+@media(max-width:860px){.og{grid-template-columns:1fr}}
+</style>
+<section class="sec w" id="clubs"><div class="sh"><h2>Trouve ton club</h2><span style="color:var(--mut)">Adresses d'exemple</span></div><div class="cf"><div class="cities" id="cities"></div><div class="cl" id="cl"></div></div></section>
+<section class="sec offres" id="offres"><div class="w"><div class="sh"><h2>Choisis ta formule</h2><span style="color:var(--mut)">Sans frais d'inscription jusqu'au 31/01 · prix d'exemple</span></div><div class="og"><div class="of"><h3>Essentiel</h3><div class="pr">249 DH<small> / mois</small></div><ul><li>Accès à votre club</li><li>Plateau cardio et musculation</li><li>Vestiaires et casiers</li></ul><a class="btn v" href="#">Choisir</a></div><div class="of best"><h3>Premium</h3><div class="pr">349 DH<small> / mois</small></div><ul><li>Accès à tous les clubs</li><li>Cours collectifs illimités</li><li>1 séance de coaching offerte</li><li>Application de suivi</li></ul><a class="btn v" href="#">Choisir</a></div><div class="of"><h3>Annuel</h3><div class="pr">2 990 DH<small> / an</small></div><ul><li>Tous les avantages Premium</li><li>2 mois offerts</li><li>Accès invité 4 fois par an</li></ul><a class="btn v" href="#">Choisir</a></div></div></div></section>
+
+<style>
+.cg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.cc{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:3/4;color:#fff;background:var(--p)}
+.cc img{opacity:.75}
+.cc div{position:absolute;inset:auto 0 0 0;padding:16px;background:linear-gradient(transparent,rgba(46,16,101,.9))}
+.cc h3{font-size:24px;text-transform:uppercase}.cc span{font-size:14px;color:#e6dcfa}
+@media(max-width:860px){.cg{grid-template-columns:1fr 1fr}}
+.days{display:flex;gap:6px;overflow-x:auto;margin-bottom:14px}
+.days button{border:1px solid var(--line);background:#fff;border-radius:6px;padding:10px 16px;font-weight:700;cursor:pointer;white-space:nowrap}
+.days button{flex:none}
+.days button.on{background:var(--a);border-color:var(--a);color:var(--p2)}
+.sched{border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.sl{display:grid;grid-template-columns:90px minmax(0,1fr) minmax(0,1fr) 90px;gap:12px;padding:14px 18px;border-bottom:1px solid var(--line);align-items:center}
+.sl:last-child{border:0}.sl b{font-size:18px}.sl .lv{font-size:13px;background:var(--soft);border-radius:4px;padding:3px 8px;text-align:center}
+@media(max-width:600px){.sl{grid-template-columns:70px minmax(0,1fr)}.sl span:nth-child(3),.sl .lv{grid-column:2}}
+.app{background:var(--p2);color:#fff;border-radius:14px;padding:36px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:center}
+.app h2{font-size:clamp(28px,3.6vw,42px);text-transform:uppercase}
+.app .im{border-radius:10px;overflow:hidden;aspect-ratio:4/3}
+@media(max-width:800px){.app{grid-template-columns:1fr;padding:24px}}
+footer{background:var(--ink);color:#b7aec6;padding-block:30px;font-size:14px;margin-top:64px}
+footer .c{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}footer h4{color:#fff;margin:0 0 8px}footer a{display:block;padding:3px 0}
+@media(max-width:700px){footer .c{grid-template-columns:1fr 1fr}}
+</style>
+<section class="sec w" id="cours"><div class="sh"><h2>Cours collectifs</h2></div><div class="cg"><a class="cc" href="#"><img src="img/gym2.jpg" alt=""><div><h3>Abdos-fessiers</h3><span>45 min · tous niveaux</span></div></a><a class="cc" href="#"><img src="img/gym1.jpg" alt=""><div><h3>Body pump</h3><span>55 min · intermédiaire</span></div></a><a class="cc" href="#"><img src="img/spa1.jpg" alt=""><div><h3>Yoga & stretching</h3><span>60 min · débutant</span></div></a><a class="cc" href="#"><img src="img/gym2.jpg" alt=""><div><h3>Cardio boxe</h3><span>45 min · intense</span></div></a></div></section>
+<section class="sec w" id="planning" style="padding-top:0"><div class="sh"><h2>Planning de la semaine</h2><span style="color:var(--mut)">Club Kinetik Maârif · exemple</span></div><div class="days" id="days"></div><div class="sched" id="sched"></div></section>
+<section class="w"><div class="app"><div><h2>Ton coach dans ta poche</h2><p style="color:#ddd3f2">Réserve tes cours, suis tes séances et entre au club avec ton QR code.</p><a class="btn" href="#">Télécharger l'application</a></div><div class="im"><img src="img/gym2.jpg" alt=""></div></div></section>
+<footer><div class="w c"><div><b style="color:#fff;font-size:22px">KINETIK.</b><p>Réseau de salles fictif pour démonstration.</p></div><div><h4>Le club</h4><a href="#">Nos clubs</a><a href="#">Abonnements</a><a href="#">Coaching</a></div><div><h4>Membres</h4><a href="#">Espace membre</a><a href="#">Suspendre mon abonnement</a><a href="#">FAQ</a></div><div><h4>Kinetik</h4><a href="#">Recrutement</a><a href="#">Entreprises</a><a href="#">Contact</a></div></div><p data-dm-copy style="clear:both;margin:28px auto 0;padding:16px 20px 0;max-width:1200px;font-size:13px;line-height:1.5;text-align:center;opacity:.8;border-top:1px solid rgba(127,127,127,.25)">© 2026 Digital Motion</p></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const C={Casablanca:[["Kinetik Maârif","Bd Zerktouni","6h–23h",["Piscine","Hammam","Femmes"]],["Kinetik Anfa","Bd d'Anfa","6h–23h",["Crossfit","Parking"]],["Kinetik Sidi Maârouf","Business park","6h–22h",["Cours","Parking"]],["Kinetik Ain Sebaâ","Route de Rabat","7h–22h",["Femmes"]]],Rabat:[["Kinetik Agdal","Av. de France","6h–23h",["Piscine","Cours"]],["Kinetik Hay Riad","Mahaj Riad","6h–22h",["Femmes","Parking"]]],Marrakech:[["Kinetik Guéliz","Av. Mohammed V","6h–23h",["Hammam","Cours"]]],Tanger:[["Kinetik Malabata","Corniche","6h–23h",["Piscine"]]],Kénitra:[["Kinetik Centre","Av. Mohammed Diouri","6h–22h",["Cours","Femmes"]]]};
+let cur='Casablanca';
+const dc=()=>{$('cities').innerHTML=Object.keys(C).map(c=>`<button class="${c===cur?'on':''}" data-c="${c}">${c}<span>${C[c].length}</span></button>`).join('');$('cl').innerHTML=C[cur].map(c=>`<div class="club"><h3>${c[0]}</h3><span>${c[1]}, ${cur} · ${c[2]}</span><div class="tags">${c[3].map(t=>`<i>${t}</i>`).join('')}</div><a href="#" style="color:var(--p);font-weight:700">Voir le club ›</a></div>`).join('')};
+$('cities').addEventListener('click',e=>{const b=e.target.closest('button');if(b){cur=b.dataset.c;dc()}});dc();
+$('tc').innerHTML=Object.values(C).flat().map(c=>`<option>${c[0]}</option>`).join('');
+const D=["Lundi","Mardi","Mercredi","Jeudi","Vendredi","Samedi","Dimanche"],K=[["Body pump","Salle 1","Inter."],["Yoga","Studio zen","Débutant"],["Cardio boxe","Salle 2","Intense"],["Abdos-fessiers","Salle 1","Tous"],["Cycling","Studio vélo","Intense"],["Pilates","Studio zen","Tous"]],H=["07:00","09:30","12:30","18:00","19:15","20:30"];
+let day=(new Date().getDay()+6)%7;
+const ds=()=>{$('days').innerHTML=D.map((d,i)=>`<button class="${i===day?'on':''}" data-d="${i}">${d}</button>`).join('');$('sched').innerHTML=H.map((h,i)=>{const k=K[(i+day*2)%K.length];return `<div class="sl"><b>${h}</b><span style="font-weight:700">${k[0]}</span><span style="color:var(--mut)">${k[1]} · coach ${["Salma","Yassine","Nora","Mehdi","Imane","Omar"][(i+day)%6]}</span><span class="lv">${k[2]}</span></div>`}).join('')};
+$('days').addEventListener('click',e=>{const b=e.target.closest('button');if(b){day=+b.dataset.d;ds()}});ds();
+$('tf').addEventListener('submit',e=>{e.preventDefault();const o=$('tok');o.style.display='block';o.textContent=`Merci ${$('tn').value.split(' ')[0]} ! Votre essai au ${$('tc').value} est noté (démo).`});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

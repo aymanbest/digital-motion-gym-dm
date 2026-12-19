@@ -1,0 +1,1 @@
+window.DM_DEMO={"id":"gym-dm","name":"Kinetik Club","niche":{"en":"Gyms & fitness","fr":"Salles de sport & fitness","ar":"القاعات الرياضية واللياقة"},"whatsapp":"212644490110","home":"https://www.digital-motion.ma/{lang}/work/#demos"};
